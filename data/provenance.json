@@ -81,11 +81,11 @@
     "status": "frozen"
   },
   "WV": {
-    "as_of": "2026-07-16",
-    "extracted_on": "2026-10-04",
-    "pipeline_run": "manual: Phase 0 provenance build, 2026-10-04",
-    "sites": 22,
-    "source_commit": "39fa534d9e59f7cfbafb039af977fefe1818c5af",
+    "as_of": "2026-11-01",
+    "extracted_on": "2026-11-02",
+    "pipeline_run": "https://github.com/peyton1754/DCScreenerMap/actions/runs/41476775664",
+    "sites": 15,
+    "source_commit": "c82580b00b1439848691dfdce8a1ca536383bd33",
     "source_repo": "peyton1754/WestVirginiaDCScreener",
     "status": "live"
   }
